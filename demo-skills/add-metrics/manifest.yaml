@@ -1,0 +1,10 @@
+skill: add-metrics
+version: "1.0.0"
+description: Adds metrics collection to the demo project
+core_version: "0.1.0"
+adds:
+  - src/metrics.rs
+modifies:
+  - src/main.rs
+conflicts: []
+depends: []

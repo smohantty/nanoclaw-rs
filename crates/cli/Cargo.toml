@@ -1,0 +1,13 @@
+[package]
+name = "nanoclaw-cli"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "nanoclaw-skills"
+path = "src/main.rs"
+
+[dependencies]
+nanoclaw-skills-engine = { path = "../skills-engine" }
+clap = { workspace = true }
+anyhow = { workspace = true }

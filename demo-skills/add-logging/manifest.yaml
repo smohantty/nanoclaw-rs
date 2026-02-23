@@ -1,0 +1,10 @@
+skill: add-logging
+version: "1.0.0"
+description: Adds structured logging to the demo project
+core_version: "0.1.0"
+adds:
+  - src/logging.rs
+modifies:
+  - src/main.rs
+conflicts: []
+depends: []
